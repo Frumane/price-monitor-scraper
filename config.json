@@ -1,0 +1,28 @@
+{
+  "user_agent": "Mozilla/5.0 (price-monitor; +https://github.com/Frumane/price-monitor-scraper)",
+  "request_delay_sec": 1.0,
+  "timeout_sec": 15,
+  "currency_symbol": "£",
+  "targets": [
+    {
+      "name": "A Light in the Attic",
+      "url": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+      "price_selector": "p.price_color"
+    },
+    {
+      "name": "Tipping the Velvet",
+      "url": "https://books.toscrape.com/catalogue/tipping-the-velvet_999/index.html",
+      "price_selector": "p.price_color"
+    },
+    {
+      "name": "Soumission",
+      "url": "https://books.toscrape.com/catalogue/soumission_998/index.html",
+      "price_selector": "p.price_color"
+    },
+    {
+      "name": "Sharp Objects",
+      "url": "https://books.toscrape.com/catalogue/sharp-objects_997/index.html",
+      "price_selector": "p.price_color"
+    }
+  ]
+}

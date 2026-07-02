@@ -1,0 +1,5 @@
+data/
+report.xlsx
+__pycache__/
+.venv/
+*.pyc
